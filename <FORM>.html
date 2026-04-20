@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Título da página</title>
+</head>
+
+<body>
+    <header>
+        <h1>FORM</h1>
+
+        <section id="candidatos">
+            <h2>Aplicação para Professores</h2>
+
+            <img src="https://institutomix.com.br/wp-content/uploads/2019/07/original-359ede1d94b1d004e1e029732f284ffc-1.jpg"
+                title="Imagem de entrevista de emprego" alt="Imagem de entrevista de emprego">
+
+        </section>
+
+
+        <section id="inscricao">
+
+            <form action="inscricao">
+                <label for="nome">Nome completo: </label>
+                <input type="text" id="nome" name="nome"> <br>
+
+                <label for="email">E-mail: </label>
+                <input type="email" id="email" name="email"><br>
+
+                <label for="idade">Idade: </label>
+                <input type="idade" id="idade" name="idade"><br>
+
+                <label for="disciplina">Disciplina que gostaria lencionar: </label>
+                <select name="disciplina" id="disciplina">
+                    <option value="ausente"></option>
+                    <option value="matematica">Matemática</option>
+                    <option value="portgues">Português</option>
+                    <option value="biologia">Biologia</option>
+                    <option value="ciencias">Ciências</option>
+                    <option value="historia">História</option>
+                    <option value="geografia">Geografia</option>
+                    <option value="artes">Artes</option>
+
+                    <label for="escolaridade">Nível de escolaridade: </label>
+                    <select name="escolaridade" id="escolaridade">
+                        <option value="ausente"></option>
+                        <option value="superior">Ensino Superior Completo</option>
+                        <option value="cursando mestrado">Cursando Mestrado</option>
+                        <option value="mestrado">Mestrado Completo</option>
+                        <option value="cursando doutorado">Cursando Doutorado</option>
+                        <option value="doutorado">Doutorado Completo</option>
+
+                        <label for="turno">Disponibilidade de turno: </label>
+                        <select name="turno" id="turno">
+                            <option value="ausente"></option>
+                            <option value="matutino">Matutino (07-12h am)</option>
+                            <option value="vespertino">Vespertino (13-18h pm)</option>
+                            <option value="noturno">Noturno (18h30-22h30 pm)</option>
+
+                        </select>
+
+                        <label for="descricao"></label>
+
+                        <br>
+
+                        <div class="caixa-texto">
+                            Me conte, quem é você? Escreva na caixa abaixo.
+                        </div>
+                        <style>
+                            {
+                                width: 400px;
+                                height: 150px;
+                                padding: 10px;
+                                resize: none;
+                                overflow-y: scroll;
+                            }
+                        </style>
+
+                        <textarea class="caixa-texto" placeholder="Digite seu texto (em até 200 palavras)"></textarea>
+
+                        <br>
+
+                        <input type="submit" value="Enviar mensagem">
+                        <input type="datetime-local">
+
+            </form>
+
+            <br>
+
+            <footer>
+                <p>Direitos reservados a Camila Nunes Máximo</p>
+            </footer>
+
+
+</html>
